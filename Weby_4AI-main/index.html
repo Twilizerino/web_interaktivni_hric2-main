@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interaktivní Portfolio</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ===== HEADER / NAVIGACE ===== -->
+    <header id="header">
+        <div class="header-content">
+            <div class="logo">MyPortfolio</div>
+            <nav class="navbar">
+                <a href="#hero" class="nav-link">Úvod</a>
+                <a href="#about" class="nav-link">O mně</a>
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#contact" class="nav-link">Kontakt</a>
+                <button id="theme-toggle" class="theme-btn">🌙</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== HLAVNÍ OBSAH ===== -->
+    <main>
+        <!-- SEKCE 1: ÚVOD (HERO) -->
+        <section id="hero" class="section hero">
+            <h2>Vítejte na mém portfoliu</h2>
+            <p>Jsem vývojář zaměřený na web development, UI/UX design a interaktivní aplikace.</p>
+            <p>Moje specialita je propojení HTML, CSS, JavaScriptu a jQuery do moderních webových řešení.</p>
+            <a href="#portfolio" class="nav-link btn">Podívej se na mou tvorbu ↓</a>
+        </section>
+
+        <!-- SEKCE 2: O MNĚ / PROFIL -->
+        <section id="about" class="section">
+            <h2>📌 O mně</h2>
+            <div class="about-container">
+                <div class="about-text">
+                    <p>Jsem student 3. ročníku IT oboru se zaměřením na webový vývoj. Mám vášeň pro tvorbu moderních, funkčních a esteticky přitažlivých webů.</p>
+                    <p><strong>Moje dovednosti:</strong></p>
+                    <ul class="skills-list">
+                        <li>✓ HTML semantika a struktura</li>
+                        <li>✓ CSS s moderním designem (Flexbox, Grid)</li>
+                        <li>✓ JavaScript a jQuery</li>
+                        <li>✓ Responzivní design a UX principy</li>
+                        <li>✓ Práce s Git a verzování</li>
+                        <li>✓ Animace a interaktivní prvky</li>
+                    </ul>
+                </div>
+                <div class="about-extra-wrapper">
+                    <button id="toggle-about" class="btn btn-secondary">Více informací</button>
+                    <div id="about-extra" class="about-extra hidden-content">
+                        <h3>🎓 Vzdělání</h3>
+                        <p>Student Střední školy Baltaci, IT. Aktivně se připravuji na maturitu s fokusem na programování a vývoj aplikací.</p>
+                        <h3>🏆 Zajímavá fakta</h3>
+                        <p>Rád experimentuji s novými technologiemi, mám rád čistý kód a optimalizaci. Ve volném čase hraju videohry a zabývám se car modem.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEKCE 3: PORTFOLIO / GALERIE -->
+        <section id="portfolio" class="section">
+            <h2>Portfolio & Projekty</h2>
+            
+            <!-- Filtry -->
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">Všechny</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+                <button class="filter-btn" data-filter="interactive">Interaktivní</button>
+            </div>
+
+            <!-- Portfolio karty -->
+            <div class="portfolio-grid">
+                <div class="portfolio-card" data-type="web">
+                    <h3>E-Shop Website</h3>
+                    <p>Moderní e-shop s HTML5, CSS a responsivním designem.</p>
+                    <p class="tag">Web Development</p>
+                </div>
+                <div class="portfolio-card" data-type="design">
+                    <h3>UI Design System</h3>
+                    <p>Kompletní design systém s barevnou paletou a komponentami.</p>
+                    <p class="tag">UI/UX Design</p>
+                </div>
+                <div class="portfolio-card" data-type="interactive">
+                    <h3>JavaScript Quiz App</h3>
+                    <p>Interaktivní aplikace na testování znalostí s jQuery animacemi.</p>
+                    <p class="tag">JavaScript/jQuery</p>
+                </div>
+                <div class="portfolio-card" data-type="web">
+                    <h3>Landing Page</h3>
+                    <p>Optimalizovaná landing page pro startup.</p>
+                    <p class="tag">Web Development</p>
+                </div>
+                <div class="portfolio-card" data-type="design">
+                    <h3>Brand Identity</h3>
+                    <p>Komplexní branding projekt s logem a design guidelines.</p>
+                    <p class="tag">Branding</p>
+                </div>
+                <div class="portfolio-card" data-type="interactive">
+                    <h3>Weather Dashboard</h3>
+                    <p>Dynamický dashboard s API integrací a real-time daty.</p>
+                    <p class="tag">Interaktivní</p>
+                </div>
+            </div>
+
+            <!-- Tabulka projektů -->
+            <h3 style="margin-top: 2rem;">📊 Přehled technologií</h3>
+            <table class="projects-table">
+                <thead>
+                    <tr>
+                        <th>Projekt</th>
+                        <th>Technologie</th>
+                        <th>Rok</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="project-row" data-tech="web">
+                        <td><strong>E-Shop</strong></td>
+                        <td>HTML, CSS, JavaScript</td>
+                        <td>2023 & 2025</td>
+                        <td><span class="status-badge success">✓ Hotovo</span></td>
+                    </tr>
+                    <tr class="project-row" data-tech="design">
+                        <td><strong>UI System</strong></td>
+                        <td>CSS Variables, Design Tokens</td>
+                        <td>2025</td>
+                        <td><span class="status-badge success">✓ Hotovo</span></td>
+                    </tr>
+                    <tr class="project-row" data-tech="interactive">
+                        <td><strong>Quiz App</strong></td>
+                        <td>jQuery, AJAX, JSON</td>
+                        <td>2024</td>
+                        <td><span class="status-badge progress">⏳ V přípravě</span></td>
+                    </tr>
+                    <tr class="project-row" data-tech="web">
+                        <td><strong>Landing Page</strong></td>
+                        <td>HTML, CSS, SEO</td>
+                        <td>2024</td>
+                        <td><span class="status-badge success">✓ Hotovo</span></td>
+                    </tr>
+                    <tr class="project-row" data-tech="design">
+                        <td><strong>Brand Identity</strong></td>
+                        <td>Design, Branding, Logo</td>
+                        <td>2022
+                        </td>
+                        <td><span class="status-badge success">✓ Hotovo</span></td>
+                    </tr>
+                    <tr class="project-row" data-tech="interactive">
+                        <td><strong>Weather App</strong></td>
+                        <td>API, JavaScript, Real-time</td>
+                        <td>2024</td>
+                        <td><span class="status-badge progress">⏳ V přípravě</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- SEKCE 4: KONTAKT / FORMULÁŘ -->
+        <section id="contact" class="section">
+            <h2>📬 Kontakt</h2>
+            <p>Máš zajímavý projekt nebo nabídku? Kontaktuj mě níže!</p>
+            
+            <form id="contact-form" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Jméno *</label>
+                    <input type="text" id="name" name="name" placeholder="Tvoje jméno" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" placeholder="tvuj@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Zpráva *</label>
+                    <textarea id="message" name="message" rows="6" placeholder="Napiš svou zprávu..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Odeslat zprávu ✉️</button>
+            </form>
+
+            <!-- Zpráva od formuláře -->
+            <div id="form-msg" class="form-message"></div>
+
+            <!-- Další kontaktní info -->
+            <div class="contact-info">
+                <p><strong>📧 Email:</strong> jasahric20@gmail.com</p>
+                <p><strong>🔗 LinkedIn:</strong> linkedin.com/in/nemám :) </p>
+                <p><strong>💻 GitHub:</strong> github.com/web_interaktivni_hric</p>
+                <p><strong>📱 Telefon:</strong> +420 792 335 941</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>&copy; 2025 MyPortfolio. Všechna práva vyhrazena. | Vytvořeno s ❤️ pomocí HTML, CSS a jQuery</p>
+    </footer>
+
+    <!-- ===== BACK TO TOP BUTTON ===== -->
+    <button id="back-to-top">↑</button>
+
+    <!-- jQuery z CDN (BONUS) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- Vlastní script -->
+    <script src="script.js"></script>
+</body>
+</html>

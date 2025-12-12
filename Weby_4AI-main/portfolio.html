@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Moje projekty</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.1/jquery-ui.min.js"></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <h1 class="logo">Portfolio</h1>
+            <ul class="nav-menu">
+                <a href="index.html" class="nav-link">🏠 Domů</a>
+                <li><a href="hero.html" class="nav-link">👋 Hero</a></li>
+                <li><a href="about.html" class="nav-link">ℹ️ O mně</a></li>
+                <li><a href="portfolio.html" class="nav-link active">📂 Portfolio</a></li>
+                <li><a href="contact.html" class="nav-link">📧 Kontakt</a></li>
+                <li><button id="theme-toggle" class="nav-link">🌙</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section id="portfolio" class="section">
+            <h2>Moje projekty</h2>
+            <p class="section-subtitle">Filtruj projekty podle typu</p>
+
+            <!-- Filtry -->
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">Všechny</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="design">UI/UX Design</button>
+                <button class="filter-btn" data-filter="interactive">Interaktivní</button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="portfolio-grid">
+                <div class="portfolio-card" data-type="web">
+                    <h3>E-Shop Website</h3>
+                    <p>Moderní e-shop s HTML5, CSS a responsivním designem.</p>
+                    <span class="tag">Web Development</span>
+                </div>
+
+                <div class="portfolio-card" data-type="design">
+                    <h3>UI Design System</h3>
+                    <p>Kompletní design systém s barevnou paletou a komponentami.</p>
+                    <span class="tag">UI/UX Design</span>
+                </div>
+
+                <div class="portfolio-card" data-type="interactive">
+                    <h3>JavaScript Quiz App</h3>
+                    <p>Interaktivní aplikace na testování znalostí s jQuery animacemi.</p>
+                    <span class="tag">JavaScript/jQuery</span>
+                </div>
+
+                <div class="portfolio-card" data-type="web">
+                    <h3>Landing Page</h3>
+                    <p>Optimalizovaná landing page pro startup s vysokou konverzí.</p>
+                    <span class="tag">Web Development</span>
+                </div>
+
+                <div class="portfolio-card" data-type="design">
+                    <h3>Brand Identity</h3>
+                    <p>Komplexní branding projekt s logem a design guidelines.</p>
+                    <span class="tag">Branding</span>
+                </div>
+
+                <div class="portfolio-card" data-type="interactive">
+                    <h3>Weather Dashboard</h3>
+                    <p>Dynamický dashboard s API integrací a real-time daty.</p>
+                    <span class="tag">API/JavaScript</span>
+                </div>
+            </div>
+
+            <!-- Tabulka projektů -->
+            <h3 style="margin-top: var(--space-32);">Technologické detaily</h3>
+            <table class="projects-table">
+                <thead>
+                    <tr>
+                        <th>Projekt</th>
+                        <th>Technologie</th>
+                        <th>Rok</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="project-row" data-tech="web">
+                        <td>E-Shop</td>
+                        <td>HTML, CSS, JavaScript</td>
+                        <td>2023–2025</td>
+                        <td><span class="status-badge success">✓ Hotovo</span></td>
+                    </tr>
+                    <tr class="project-row" data-tech="design">
+                        <td>UI System</td>
+                        <td>CSS Variables, Design Tokens</td>
+                        <td>2025</td>
+                        <td><span class="status-badge success">✓ Hotovo</span></td>
+                    </tr>
+                    <tr class="project-row" data-tech="interactive">
+                        <td>Quiz App</td>
+                        <td>jQuery, AJAX, JSON</td>
+                        <td>2024</td>
+                        <td><span class="status-badge progress">⏳ V přípravě</span></td>
+                    </tr>
+                    <tr class="project-row" data-tech="web">
+                        <td>Landing Page</td>
+                        <td>HTML, CSS, SEO</td>
+                        <td>2024</td>
+                        <td><span class="status-badge success">✓ Hotovo</span></td>
+                    </tr>
+                    <tr class="project-row" data-tech="design">
+                        <td>Brand Identity</td>
+                        <td>Design, Branding, Logo</td>
+                        <td>2022</td>
+                        <td><span class="status-badge success">✓ Hotovo</span></td>
+                    </tr>
+                    <tr class="project-row" data-tech="interactive">
+                        <td>Weather App</td>
+                        <td>API, JavaScript, Real-time</td>
+                        <td>2024</td>
+                        <td><span class="status-badge progress">⏳ V přípravě</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Moje Portfolio. Všechna práva vyhrazena. | Vytvořeno s ❤️ v Zlíně</p>
+    </footer>
+
+    <button id="back-to-top" title="Zpět nahoru">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

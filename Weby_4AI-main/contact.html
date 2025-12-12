@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - Napiš mi</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.1/jquery-ui.min.js"></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <h1 class="logo">Kontakt</h1>
+            <ul class="nav-menu">
+                <a href="index.html" class="nav-link">🏠 Domů</a>
+                <li><a href="hero.html" class="nav-link">👋 Hero</a></li>
+                <li><a href="about.html" class="nav-link">ℹ️ O mně</a></li>
+                <li><a href="portfolio.html" class="nav-link">📂 Portfolio</a></li>
+                <li><a href="contact.html" class="nav-link active">📧 Kontakt</a></li>
+                <li><button id="theme-toggle" class="nav-link">🌙</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="section">
+            <h2>Kontaktuj mě</h2>
+            <p class="section-subtitle">Máš zajímavý projekt nebo nabídku? Nestyď se, napiš mi!</p>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-32); margin-top: var(--space-32);">
+                <!-- Formulář -->
+                <div>
+                    <h3>Pošli mi zprávu</h3>
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Jméno *</label>
+                            <input type="text" id="name" name="name" placeholder="Tvoje jméno" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" placeholder="tvuj@email.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Zpráva *</label>
+                            <textarea id="message" name="message" rows="6" placeholder="Napiš svou zprávu..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Odeslat zprávu</button>
+                    </form>
+                    <div id="form-msg" class="form-message"></div>
+                </div>
+
+                <!-- Kontaktní informace -->
+                <div>
+                    <h3>Kontaktní informace</h3>
+                    <div class="contact-info">
+                        <p>
+                            <strong>📧 Email:</strong><br>
+                            <a href="mailto:jasahric20@gmail.com">jasahric20@gmail.com</a>
+                        </p>
+
+                        <p>
+                            <strong>📱 Telefon:</strong><br>
+                            <a href="tel:+420792335941">+420 792 335 941</a>
+                        </p>
+
+                        <p>
+                            <strong>🌍 Lokace:</strong><br>
+                            Zlín, Česká republika
+                        </p>
+
+                        <p>
+                            <strong>🔗 Sociální sítě:</strong><br>
+                            <a href="#" target="_blank">GitHub</a> | 
+                            <a href="#" target="_blank">LinkedIn</a> | 
+                            <a href="#" target="_blank">Twitter</a>
+                        </p>
+
+                        <p>
+                            <strong>⏰ Dostupnost:</strong><br>
+                            Pondělí – Pátek: 9:00 – 17:00<br>
+                            (a také mimo pracovní dobu 😄)
+                        </p>
+                    </div>
+
+                    <div class="card" style="margin-top: var(--space-24);">
+                        <h4>💡 Pro jaké projekty se zajímám?</h4>
+                        <ul style="list-style: none; padding: 0; margin: 0;">
+                            <li>✓ Frontend web development</li>
+                            <li>✓ UI/UX design</li>
+                            <li>✓ Webové aplikace</li>
+                            <li>✓ Interaktivní projekty</li>
+                            <li>✓ Freelance práce</li>
+                            <li>✓ Spolupráce na studiích</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mapa nebo další obsah -->
+            <div class="card" style="margin-top: var(--space-32); text-align: center;">
+                <h3>Chci pracovat s nejlepšími!</h3>
+                <p>Hledám pozici <strong>junior front-end developera</strong> v progresivní společnosti. 
+                Jsem připraven se naučit nové technologie a rozvíjet se v profesi.</p>
+                <p><em>Nezávazně se mi ozvi a pohovořme! 👋</em></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Moje Portfolio. Všechna práva vyhrazena. | Vytvořeno s ❤️ v Zlíně</p>
+    </footer>
+
+    <button id="back-to-top" title="Zpět nahoru">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

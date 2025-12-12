@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero - Uvítání</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.1/jquery-ui.min.js"></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <h1 class="logo">Developer</h1>
+            <ul class="nav-menu">
+                <a href="hero.html" class="btn">Více o mně</a>
+                <li><a href="portfolio.html" class="btn btn-secondary">Podívej se na mou tvorbu ↓</a></li>                
+                <li><a href="about.html" class="nav-link">ℹ️ O mně</a></li>
+                <li><a href="contact.html" class="nav-link">📧 Kontakt</a></li>
+                <li><button id="theme-toggle" class="nav-link">🌙</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div style="text-align: center; padding: var(--space-32);">
+                <h1>👋 Ahoj, jsem vývojář!</h1>
+                <p>Tvořím moderní, funkční a krásné webové aplikace.</p>
+                
+                <div class="hero-cta" style="margin-top: var(--space-32);">
+                    <a href="portfolio.html" class="btn">Podívej se na moje projekty</a>
+                    <a href="contact.html" class="btn btn-secondary">Kontaktuj mě</a>
+                </div>
+
+                <div style="margin-top: var(--space-32);">
+                    <p><strong>Speciality:</strong></p>
+                    <ul style="list-style: none; padding: 0;">
+                        <li>✓ HTML5 & Semantic Web</li>
+                        <li>✓ CSS3 & Modern Layouts</li>
+                        <li>✓ JavaScript & jQuery</li>
+                        <li>✓ Responsivní design</li>
+                        <li>✓ UI/UX Design</li>
+                        <li>✓ Animace & Interakce</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="text-align: center;">
+            <h2>Rychlý přehled mých stack technologií</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--space-16); margin-top: var(--space-24);">
+                <div class="card">
+                    <h4>Frontend</h4>
+                    <p>HTML, CSS, JavaScript</p>
+                </div>
+                <div class="card">
+                    <h4>Frameworky</h4>
+                    <p>jQuery, Bootstrap</p>
+                </div>
+                <div class="card">
+                    <h4>Tools</h4>
+                    <p>Git, VS Code, Figma</p>
+                </div>
+                <div class="card">
+                    <h4>Principy</h4>
+                    <p>Accessibility, SEO</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Moje Portfolio. Všechna práva vyhrazena. | Vytvořeno s ❤️ v Zlíně</p>
+    </footer>
+
+    <button id="back-to-top" title="Zpět nahoru">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
